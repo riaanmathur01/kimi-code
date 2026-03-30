@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 26 26 26;
+    --foreground: 232 232 232;
+    --card: 36 36 36;
+    --card-foreground: 232 232 232;
+    --popover: 36 36 36;
+    --popover-foreground: 232 232 232;
+    --primary: 240 217 181;
+    --primary-foreground: 26 26 26;
+    --secondary: 54 54 54;
+    --secondary-foreground: 232 232 232;
+    --muted: 42 42 42;
+    --muted-foreground: 136 136 136;
+    --accent: 181 136 99;
+    --accent-foreground: 255 255 255;
+    --destructive: 220 38 38;
+    --destructive-foreground: 255 255 255;
+    --border: 51 51 51;
+    --input: 51 51 51;
+    --ring: 181 136 99;
+    --radius: 1rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply bg-ui-bg font-sans text-ui-text;
+    background-image:
+      radial-gradient(circle at 15% 20%, rgba(181, 136, 99, 0.16), transparent 22%),
+      radial-gradient(circle at 85% 15%, rgba(107, 79, 18, 0.18), transparent 20%),
+      linear-gradient(180deg, #111111 0%, #1a1a1a 100%);
+  }
+}
+
+@layer utilities {
+  .wood-frame {
+    background: linear-gradient(135deg, #8b6914 0%, #6b4f12 50%, #4a3009 100%);
+    box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.5), 0 10px 40px rgba(0, 0, 0, 0.8);
+  }
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(181, 136, 99, 0.4);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+}
